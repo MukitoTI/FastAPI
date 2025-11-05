@@ -1,0 +1,2 @@
+# FastAPI
+estudo para FastAPI
